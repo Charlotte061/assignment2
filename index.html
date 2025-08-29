@@ -1,0 +1,118 @@
+<html>
+    
+    <head>
+    <title>
+       My first website
+    </title>
+         <script src="https://cdnjs.cloudflare.com/ajax/libs/buzz/1.2.0/buzz.min.js"></script>
+    </head>
+        <style>
+            .row{
+                width:720px;
+                margin: 10px auto 10px auto ;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .image-container {
+                display: table-cell;
+                vertical-align: middle;
+                padding:20px;
+            }
+        
+            html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-image: linear-gradient(rgb(59, 7, 213), rgb(239, 188, 240));
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+ 
+}
+    
+        </style>
+  <body>
+
+        <div class="row">
+            <div class="image-container">
+                <img id="home" src="img/home.png" height="250" width="250"
+                onmouseover= "this.src='img/home2.png';"
+                    onmouseout= "this.src='img/home.png';"
+                />
+            </div>
+            <div class="image-container"><img id="notification" src="img/notification.png" height="250" width="250"
+                   onmouseover= "this.src='img/notification2.png';"
+                    onmouseout= "this.src='img/notification.png';"
+                />
+            </div>
+            <div class="image-container"><img id="profile" src="img/profile.png" height="250" width="250"
+                 onmouseover= "this.src='img/profile2.png';"
+                    onmouseout= "this.src='img/profile.png';"
+                />
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="image-container"><img id="play" src="img/play.png" height="250" width="250"
+                 onmouseover= "this.src='img/play2.png';"
+                    onmouseout= "this.src='img/play.png';"
+                />
+            </div>
+            <div class="image-container"><img id="collection" src="img/collection.png" height="250" width="250"
+                 onmouseover= "this.src='img/collection2.png';"
+                    onmouseout= "this.src='img/collection.png';"
+                />
+            </div>
+            <div class="image-container"><img id="stop" src="img/stop.png" height="250" width="250"
+                 onmouseover= "this.src='img/stop2.png';"
+                    onmouseout= "this.src='img/stop.png';"
+                /></div>
+            </div>
+
+        <div class="row">
+            <div class="image-container"><img id="settings" src="img/settings.png" height="250" width="250"
+                 onmouseover= "this.src='img/settings2.png';"
+                    onmouseout= "this.src='img/settings.png';"
+                    />
+                </div>
+            <div class="image-container"><img id="exit" src="img/exit.png" height="250" width="250"
+                 onmouseover= "this.src='img/exit2.png';"
+                    onmouseout= "this.src='img/exit.png';"
+                    />
+                </div>
+            <div class="image-container"><img id="search" src="img/search.png" height="250" width="250"
+                 onmouseover= "this.src='img/search2.png';"
+                    onmouseout= "this.src='img/search.png';"
+                   />
+                </div>
+        </div>
+        
+        <script>
+            var sound1 = new buzz.sound("sound/home.mp3");
+            var sound2 = new buzz.sound("sound/notification.mp3");
+            var sound3 = new buzz.sound("sound/profile.mp3");
+            var sound4 = new buzz.sound("sound/play.mp3");
+            var sound5 = new buzz.sound("sound/collection.mp3");
+            var sound6 = new buzz.sound("sound/stop.mp3");
+            var sound7 = new buzz.sound("sound/settings.mp3");
+            var sound8 = new buzz.sound("sound/exit.mp3");
+            var sound9 = new buzz.sound("sound/search.mp3");
+     
+            window.onload = function() {
+                document.getElementById('home').addEventListener('click', function () {sound1.play(); });  
+                document.getElementById('notification').addEventListener('click', function () {sound2.play(); });
+                document.getElementById('profile').addEventListener('click', function () {sound3.play(); });
+                document.getElementById('play').addEventListener('click', function () {sound4.play(); });
+                document.getElementById('collection').addEventListener('click', function () {sound5.play(); }); 
+                document.getElementById('stop').addEventListener('click', function () {sound6.play(); }); 
+                document.getElementById('settings').addEventListener('click', function () {sound7.play(); }); 
+                document.getElementById('exit').addEventListener('click', function () {sound8.play(); }); 
+                document.getElementById('search').addEventListener('click', function () {sound9.play(); });
+            };  
+        </script>   
+        
+    </body>
+    
+</html>
